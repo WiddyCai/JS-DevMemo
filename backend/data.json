@@ -1,0 +1,8 @@
+[
+  {
+    "id": "1-promise-all",
+    "title": "实现一个Promise.all",
+    "question": "",
+    "answer": "// 未找到标准答案文件，这是该题的测试用例：\n/**\n * \n * @param {Mocha.MochaGlobals['describe']} describe \n * @param {Mocha.MochaGlobals['it']} it \n * @param {import('chai')['expect']} expect \n * @param {() => any} code \n */\nexport default function test(describe, it, expect, code) {\n    describe('#indexOf()', function () {\n        it('should return -1 when the value is not present', function () {\n            expect([1, 2, 3].indexOf(4)).to.equal(-1);\n        });\n    });\n    it('should take less than 500ms', function (done) {\n        expect(2).to.equal(200);\n    });\n}"
+  }
+]
